@@ -1,0 +1,8 @@
+br\com\gamevault\model\ItemJogo.class
+br\com\gamevault\Main.class
+br\com\gamevault\service\GameVault.class
+br\com\gamevault\dao\Conexao.class
+br\com\gamevault\model\JogoDigital.class
+br\com\gamevault\model\JogoFisico.class
+br\com\gamevault\model\Usuario.class
+br\com\gamevault\dao\GameVaultDAO.class
